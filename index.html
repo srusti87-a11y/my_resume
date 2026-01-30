@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume - Srusti S L</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        .resume {
+            width: 800px;
+            margin: 20px auto;
+            background: #ffffff;
+            padding: 20px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        .top {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        h1, h2 {
+            color: #333;
+        }
+
+        hr {
+            margin: 15px 0;
+        }
+
+        a {
+            color: blue;
+            cursor: pointer;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        /* Hide sections by default */
+        .toggle-section {
+            display: none;
+            margin-top: 10px;
+        }
+    </style>
+
+    <script>
+        function toggleSection(id) {
+            const section = document.getElementById(id);
+            section.style.display =
+                section.style.display === "none" || section.style.display === ""
+                ? "block"
+                : "none";
+        }
+    </script>
+</head>
+
+<body>
+
+<div class="resume">
+    <div class="top">
+        <img src="./Assets/my_pic.jpeg" alt="My Photo" class="photo">
+
+        <div>
+            <h1>SRUSTI S L</h1>
+            <p>
+                📞 7204951219 <br>
+                📧 ssrusti87@gmail.com <br>
+                📍 Kodagu, 571234
+            </p>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- Objective -->
+    <h2>Objective</h2>
+    <p>
+        Seeking an internship opportunity to apply my knowledge
+        and further develop skills.
+    </p>
+
+    <hr>
+
+    <!-- Work Experience -->
+    <h2>Work Experience</h2>
+    <p>
+        <strong>Sales Executive</strong><br>
+        Rajarajeshwari Cloth Shop <br>
+        2019 – 2022 (3 Years)
+    </p>
+
+    <hr>
+
+    <!-- Education -->
+    <h2>Academic Qualification</h2>
+    <p>
+        <strong>BCA</strong><br>
+        2023 – Present, Mysore University (69.73%)<br><br>
+
+        <strong>PUC</strong><br>
+        2021 – 2023, KSEAB (58.16%)<br><br>
+
+        <strong>SSLC</strong><br>
+        2021, KSEAB (73.44%)
+    </p>
+
+    <hr>
+
+    <!-- Skills -->
+    <h2>Skills</h2>
+    <p>
+        <strong>Interpersonal:</strong> Teamwork, Selling <br>
+        <strong>Technical:</strong> Tally Prime, Windows, MS-DOS, MS Office <br>
+        <strong>Competency:</strong> Editing
+    </p>
+
+    <hr>
+
+    <!-- Certifications -->
+    <h2>Certifications</h2>
+    <p>
+        Design Fundamental with AI – Coursera (2023)<br>
+        Diploma in Office Automation – RCTA (2023)
+    </p>
+
+    <hr>
+
+    <!-- Projects -->
+    <h2>Projects</h2>
+    <p>
+        Employee Record System <br>
+        College Canteen Food Ordering System
+    </p>
+
+    <hr>
+
+    <!-- Links -->
+    <h2>Other</h2>
+    <p>
+        <a onclick="toggleSection('hobbies')">My Hobbies</a> |
+        <a onclick="toggleSection('contact')">Contact Me</a>
+    </p>
+
+    <!-- Hobbies (Hidden by default) -->
+    <div id="hobbies" class="toggle-section">
+        <h3>Hobbies</h3>
+        <p>
+            Travelling <br>
+            Solving Puzzles <br>
+            Dancing <br>
+            Cooking <br>
+            Mehndi Artist
+        </p>
+    </div>
+
+    <!-- Contact (Hidden by default) -->
+    <div id="contact" class="toggle-section">
+        <h3>Contact Details</h3>
+        <p>
+            📞 Mobile: 7204951219 <br>
+            📧 Email: ssrusti87@gmail.com
+        </p>
+    </div>
+
+    <hr>
+
+    <!-- Languages -->
+    <h2>Languages</h2>
+    <p>
+        Kannada (Native) <br>
+        English (Proficiency)
+    </p>
+
+    <hr>
+
+    <!-- Declaration -->
+    <h2>Declaration</h2>
+    <p>
+        I hereby declare that all the above information is true to the best of my
+        knowledge and belief.
+    </p>
+
+    <p><strong>Name:</strong> Srusti S L</p>
+
+</div>
+
+</body>
+</html>
